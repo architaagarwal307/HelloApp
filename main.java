@@ -1,13 +1,17 @@
-import java.util.*;
 class main {
     public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-        System.out.println("Enter a name:");
-        String name = sc.nextLine(); 
-        if (name.isEmpty()) {
+
+        if (args.length == 0) {
             System.out.println("Hello World!");
         } else {
-            System.out.println("Hello, " + name + "!");
+            System.out.print("Hello ");
+            for (int i = 0; i < args.length; i++) {
+                System.out.print(args[i]);
+                if (i < args.length - 1) {
+                    System.out.print(", ");
+                }
+            }
+            System.out.println("!");
         }
     }
 }
